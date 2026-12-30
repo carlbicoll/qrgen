@@ -68,11 +68,11 @@ export default function App() {
       </a>
 
       <header className="site-header enter" style={{ '--enter-index': 0 }}>
-        <a className="brand" href="/" aria-label="QR Code Generator home">
+        <a className="brand" href="/" aria-label="qrgen home">
           <span className="brand-mark" aria-hidden="true">
             <QrCode size={18} />
           </span>
-          <span className="brand-text">qr generator</span>
+          <span className="brand-text">qrgen</span>
         </a>
         <span className="header-note">
           <ShieldCheck size={16} aria-hidden="true" />
@@ -82,16 +82,12 @@ export default function App() {
 
       <main>
         <section className="hero">
-          <p className="eyebrow enter" style={{ '--enter-index': 1 }}>
-            <QrCode size={14} aria-hidden="true" />
-            <span>QR Code Generator</span>
-          </p>
-          <h1 className="enter" style={{ '--enter-index': 2 }}>
+          <h1 className="enter" style={{ '--enter-index': 1 }}>
             Paste a link.
             <br />
             Get a <span className="accent-word">QR code</span>.
           </h1>
-          <p className="lede enter" style={{ '--enter-index': 3 }}>
+          <p className="lede enter" style={{ '--enter-index': 2 }}>
             Paste a link or any text. The QR code is drawn in your browser, and you can download it
             as a PNG image.
           </p>
@@ -101,7 +97,7 @@ export default function App() {
           className="converter-card enter"
           id="generator"
           aria-labelledby="generator-heading"
-          style={{ '--enter-index': 4 }}
+          style={{ '--enter-index': 3 }}
         >
           <div className="card-top">
             <h2 id="generator-heading">Create a QR code</h2>
@@ -115,7 +111,7 @@ export default function App() {
           </Swap>
         </section>
 
-        <section className="how enter" aria-labelledby="how-heading" style={{ '--enter-index': 5 }}>
+        <section className="how enter" aria-labelledby="how-heading" style={{ '--enter-index': 4 }}>
           <h2 id="how-heading">How it works</h2>
           <ol className="how-list">
             <li>
@@ -148,7 +144,7 @@ export default function App() {
           </ol>
         </section>
 
-        <section className="notes enter" aria-labelledby="notes-heading" style={{ '--enter-index': 6 }}>
+        <section className="notes enter" aria-labelledby="notes-heading" style={{ '--enter-index': 5 }}>
           <h2 id="notes-heading">Good to know</h2>
           <ul>
             <li>The downloaded file is a 1024 × 1024 px PNG with a white border.</li>
@@ -159,7 +155,7 @@ export default function App() {
       </main>
 
       <footer className="site-footer">
-        <span>qr generator</span>
+        <span>qrgen</span>
         <span>Runs entirely in your browser. Nothing is uploaded.</span>
       </footer>
     </div>
